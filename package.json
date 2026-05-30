@@ -1,0 +1,26 @@
+{
+  "name": "rap-arena-full",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "db:inspect": "sqlite3 .data/rap-arena.sqlite '.tables'"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.10.0",
+    "next": "^15.3.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.15.29",
+    "@types/react": "^19.0.14",
+    "@types/react-dom": "^19.0.6",
+    "typescript": "^5.8.3"
+  }
+}
